@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-Scope: this license covers the analysis code in this repository (scripts/) and
-the derived results and figures produced by it. It does not cover the source
-datasets, which remain under their own terms: Italy (Alvioli et al., 2024;
-license not stated by the source), Indonesia (Samodra, 2024, Mendeley Data,
-CC BY 4.0) and Washington (Belair et al., USGS data release, CC0 1.0). See the
-"Data sources and licensing" section of README.md.

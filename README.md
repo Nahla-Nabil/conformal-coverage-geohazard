@@ -170,5 +170,7 @@ revision/preregistration.md Pre-registration of the revision analyses, with the 
 
 ## License
 
-Code: MIT License (see `LICENSE`). The source datasets keep their own licences (see "Data" above); the Italian
-benchmark is not redistributed here.
+MIT License (see `LICENSE`). It covers the analysis code in this repository (`scripts/`) and the derived results and
+figures produced by it. It does not cover the source datasets, which remain under their own terms: Italy (Alvioli et
+al., 2024; licence not stated by the source, not redistributed here), Indonesia (Samodra et al., 2024, Mendeley Data,
+CC BY 4.0) and Washington (Belair et al., USGS data release, CC0 1.0). See "Data" above.
