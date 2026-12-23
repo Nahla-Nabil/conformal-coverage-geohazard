@@ -1,0 +1,2 @@
+group_failure_n,group_covered_n,mean_failure,mean_covered,U_stat,p_value
+96,1390,12.858333299557367,19.322661896703913,39369.0,1.7431901727433594e-11

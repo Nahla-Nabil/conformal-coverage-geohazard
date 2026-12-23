@@ -1,0 +1,10 @@
+region,feature_set,blocked_cv_auc,n_blocks
+Italy,4 common,0.6548407004534318,52
+Italy,without aspect,0.6315356833289447,52
+Italy,slope only,0.5918713433701239,52
+Indonesia,4 common,0.6749998641424947,18
+Indonesia,without aspect,0.59380779604709,18
+Indonesia,slope only,0.6121141420417391,18
+Washington,4 common,0.7126619743048438,33
+Washington,without aspect,0.6941713948078045,33
+Washington,slope only,0.6443899368825965,33

@@ -1,0 +1,6 @@
+{
+  "nonconformity_score": "LAC (Sadinle et al. 2019): score(x,y) = 1 - phat(y|x)",
+  "calibration_set_size": 1104,
+  "q_hat_90": 0.72,
+  "q_hat_95": 0.79
+}

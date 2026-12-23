@@ -1,0 +1,97 @@
+variant,factor,scheme,region,nominal,n,n_landslides,coverage,ci_lo,ci_hi,n_blocks,coverage_landslide,interval
+Paper pipeline,reference,per_region,Indonesia,0.9,167,40,0.7724550898203593,0.6341396774623485,0.8814466901790559,15,0.05,12 km block bootstrap
+Paper pipeline,reference,per_region,Indonesia,0.95,167,40,0.7844311377245509,0.6544066107751512,0.8894014755405885,15,0.1,12 km block bootstrap
+Paper pipeline,reference,per_region,Washington,0.9,7523,1794,0.9191811777216536,0.9058131677217797,0.9316596961040138,31,0.738015607580825,12 km block bootstrap
+Paper pipeline,reference,per_region,Washington,0.95,7523,1794,0.9695600159510833,0.9638211236136658,0.9748382668992633,31,0.8885172798216276,12 km block bootstrap
+Paper pipeline,reference,hybrid,Indonesia,0.9,167,40,0.9101796407185628,0.8394127997914494,0.9613259668508287,15,0.625,12 km block bootstrap
+Paper pipeline,reference,hybrid,Indonesia,0.95,167,40,0.9580838323353293,0.9137055837563451,0.9928571428571429,15,0.825,12 km block bootstrap
+Paper pipeline,reference,hybrid,Washington,0.9,7523,1794,0.8689352651867606,0.8406842561915652,0.893163870086122,31,0.46098104793756967,12 km block bootstrap
+Paper pipeline,reference,hybrid,Washington,0.95,7523,1794,0.9089458992423235,0.8910981168928919,0.9243761443790498,31,0.6198439241917503,12 km block bootstrap
+Without curvature,feature definition,per_region,Indonesia,0.9,167,40,0.7724550898203593,0.6423342828318794,0.878262019783759,15,0.05,12 km block bootstrap
+Without curvature,feature definition,per_region,Indonesia,0.95,167,40,0.7904191616766467,0.6641221374045801,0.8918918918918919,15,0.125,12 km block bootstrap
+Without curvature,feature definition,per_region,Washington,0.9,7523,1794,0.9221055430014622,0.9061796814461797,0.9349657794940277,31,0.778149386845039,12 km block bootstrap
+Without curvature,feature definition,per_region,Washington,0.95,7523,1794,0.9754087465107005,0.9698405521461522,0.9804641979841792,31,0.9130434782608695,12 km block bootstrap
+Without curvature,feature definition,hybrid,Indonesia,0.9,167,40,0.9041916167664671,0.8273239675975754,0.9585809018567639,15,0.6,12 km block bootstrap
+Without curvature,feature definition,hybrid,Indonesia,0.95,167,40,0.9281437125748503,0.8699186991869918,0.9715909090909091,15,0.7,12 km block bootstrap
+Without curvature,feature definition,hybrid,Washington,0.9,7523,1794,0.8524524790642031,0.8188706084132318,0.8805611971074224,31,0.38851727982162765,12 km block bootstrap
+Without curvature,feature definition,hybrid,Washington,0.95,7523,1794,0.8953874783995747,0.8722623237516679,0.9149219580373041,31,0.5613154960981048,12 km block bootstrap
+Without aspect terms,feature set,per_region,Indonesia,0.9,167,40,0.7724550898203593,0.6341396774623485,0.8814466901790559,15,0.05,12 km block bootstrap
+Without aspect terms,feature set,per_region,Indonesia,0.95,167,40,0.7784431137724551,0.6489341400032483,0.8826304193878354,15,0.075,12 km block bootstrap
+Without aspect terms,feature set,per_region,Washington,0.9,7523,1794,0.9379237006513359,0.9261396956300646,0.948267472015216,31,0.7937569676700111,12 km block bootstrap
+Without aspect terms,feature set,per_region,Washington,0.95,7523,1794,0.9720856041472816,0.9660184164570129,0.977489366585592,31,0.8963210702341137,12 km block bootstrap
+Without aspect terms,feature set,hybrid,Indonesia,0.9,167,40,0.8922155688622755,0.8166666666666667,0.9446826143176208,15,0.675,12 km block bootstrap
+Without aspect terms,feature set,hybrid,Indonesia,0.95,167,40,0.9221556886227545,0.863156328320802,0.9664816156705079,15,0.725,12 km block bootstrap
+Without aspect terms,feature set,hybrid,Washington,0.9,7523,1794,0.8719925561611059,0.8447858256002183,0.895653216731661,31,0.507803790412486,12 km block bootstrap
+Without aspect terms,feature set,hybrid,Washington,0.95,7523,1794,0.8975142895121627,0.874863226334418,0.9171667806975055,31,0.5875139353400223,12 km block bootstrap
+Slope only,feature set,per_region,Indonesia,0.9,167,40,0.7784431137724551,0.6375,0.8881589163125204,15,0.075,12 km block bootstrap
+Slope only,feature set,per_region,Indonesia,0.95,167,40,0.7844311377245509,0.6411726998491705,0.8947368421052632,15,0.1,12 km block bootstrap
+Slope only,feature set,per_region,Washington,0.9,7523,1794,0.9197128804998006,0.9091520998448651,0.9291495654008549,31,0.8099219620958752,12 km block bootstrap
+Slope only,feature set,per_region,Washington,0.95,7523,1794,0.9661039478931277,0.9592001926835398,0.9721516207603479,31,0.8963210702341137,12 km block bootstrap
+Slope only,feature set,hybrid,Indonesia,0.9,167,40,0.8562874251497006,0.7767823150833938,0.9128205128205128,15,0.55,12 km block bootstrap
+Slope only,feature set,hybrid,Indonesia,0.95,167,40,0.8802395209580839,0.7975440708239496,0.9392558765222316,15,0.6,12 km block bootstrap
+Slope only,feature set,hybrid,Washington,0.9,7523,1794,0.8781071381097966,0.8516517708969767,0.9002589569558883,31,0.5585284280936454,12 km block bootstrap
+Slope only,feature set,hybrid,Washington,0.95,7523,1794,0.9003057290974346,0.8794593385804311,0.9180225407777325,31,0.6081382385730212,12 km block bootstrap
+"Italian scaler, all features (1a)",harmonization,italy,Indonesia,0.9,167,40,0.8982035928143712,0.8106023469994058,0.9559471365638766,15,0.6,12 km block bootstrap
+"Italian scaler, all features (1a)",harmonization,italy,Indonesia,0.95,167,40,0.9461077844311377,0.8958333333333334,0.9846938775510204,15,0.775,12 km block bootstrap
+"Italian scaler, all features (1a)",harmonization,italy,Washington,0.9,7523,1794,0.8761132526917453,0.8473944539295474,0.9000239836716404,31,0.48272017837235226,12 km block bootstrap
+"Italian scaler, all features (1a)",harmonization,italy,Washington,0.95,7523,1794,0.9383224777349461,0.9248227132280621,0.9498728082253189,31,0.7413600891861761,12 km block bootstrap
+"Italian scaler, without curvature (1a')",harmonization,italy,Indonesia,0.9,167,40,0.9041916167664671,0.8273239675975754,0.9585809018567639,15,0.6,12 km block bootstrap
+"Italian scaler, without curvature (1a')",harmonization,italy,Indonesia,0.95,167,40,0.9281437125748503,0.8699186991869918,0.9715909090909091,15,0.7,12 km block bootstrap
+"Italian scaler, without curvature (1a')",harmonization,italy,Washington,0.9,7523,1794,0.8524524790642031,0.8188706084132318,0.8805611971074224,31,0.38851727982162765,12 km block bootstrap
+"Italian scaler, without curvature (1a')",harmonization,italy,Washington,0.95,7523,1794,0.8953874783995747,0.8722623237516679,0.9149219580373041,31,0.5613154960981048,12 km block bootstrap
+Logistic regression,classifier,per_region,Indonesia,0.9,167,40,0.7964071856287425,0.6854816056542224,0.8823529411764706,15,0.225,12 km block bootstrap
+Logistic regression,classifier,per_region,Indonesia,0.95,167,40,0.8203592814371258,0.7127659574468085,0.8985507246376812,15,0.3,12 km block bootstrap
+Logistic regression,classifier,per_region,Washington,0.9,7523,1794,0.8842217200584873,0.8498686950180501,0.912522127004986,31,0.5183946488294314,12 km block bootstrap
+Logistic regression,classifier,per_region,Washington,0.95,7523,1794,0.9299481589791306,0.9070659150139037,0.9489471052905851,31,0.7073578595317725,12 km block bootstrap
+Logistic regression,classifier,hybrid,Indonesia,0.9,167,40,0.7844311377245509,0.6761904761904762,0.8543046357615894,15,0.325,12 km block bootstrap
+Logistic regression,classifier,hybrid,Indonesia,0.95,167,40,0.8323353293413174,0.7297297297297297,0.9018691588785047,15,0.475,12 km block bootstrap
+Logistic regression,classifier,hybrid,Washington,0.9,7523,1794,0.8645487172670477,0.8273678137046027,0.8950310149019798,31,0.43534002229654406,12 km block bootstrap
+Logistic regression,classifier,hybrid,Washington,0.95,7523,1794,0.9032300943772431,0.8741413618255937,0.9274066191543896,31,0.5964325529542921,12 km block bootstrap
+Tuned gradient boosting,classifier,per_region,Indonesia,0.9,167,40,0.7604790419161677,0.6240601503759399,0.8698644058358392,15,0.0,12 km block bootstrap
+Tuned gradient boosting,classifier,per_region,Indonesia,0.95,167,40,0.7604790419161677,0.6240601503759399,0.8698644058358392,15,0.0,12 km block bootstrap
+Tuned gradient boosting,classifier,per_region,Washington,0.9,7523,1794,0.9096105277150073,0.8909198276054375,0.9264577428401684,31,0.6516164994425864,12 km block bootstrap
+Tuned gradient boosting,classifier,per_region,Washington,0.95,7523,1794,0.9643759138641499,0.9579232016590619,0.9703020909726997,31,0.8522853957636566,12 km block bootstrap
+Tuned gradient boosting,classifier,hybrid,Indonesia,0.9,167,40,0.8562874251497006,0.7692307692307693,0.9259259259259259,15,0.475,12 km block bootstrap
+Tuned gradient boosting,classifier,hybrid,Indonesia,0.95,167,40,0.9281437125748503,0.8789808917197452,0.9701508415369958,15,0.7,12 km block bootstrap
+Tuned gradient boosting,classifier,hybrid,Washington,0.9,7523,1794,0.8431476804466304,0.8072025683538663,0.8737190463594362,31,0.37235228539576365,12 km block bootstrap
+Tuned gradient boosting,classifier,hybrid,Washington,0.95,7523,1794,0.8733218131064735,0.8448655796459044,0.8976080787490389,31,0.4721293199554069,12 km block bootstrap
+"Curvature recomputed (25 m, one algorithm)",feature definition,per_region,Indonesia,0.9,166,40,0.7650602409638554,0.6260121121619379,0.8743462074771764,15,0.025,12 km block bootstrap
+"Curvature recomputed (25 m, one algorithm)",feature definition,per_region,Indonesia,0.95,166,40,0.7951807228915663,0.6666666666666666,0.8942318281938326,15,0.15,12 km block bootstrap
+"Curvature recomputed (25 m, one algorithm)",feature definition,per_region,Washington,0.9,7520,1793,0.9231382978723405,0.9100022971495104,0.9349904689487307,31,0.7529280535415505,12 km block bootstrap
+"Curvature recomputed (25 m, one algorithm)",feature definition,per_region,Washington,0.95,7520,1793,0.970877659574468,0.9650383067349249,0.976355242751064,31,0.8918014500836586,12 km block bootstrap
+"Curvature recomputed (25 m, one algorithm)",feature definition,hybrid,Indonesia,0.9,166,40,0.927710843373494,0.8680522798742139,0.9707630727303695,15,0.7,12 km block bootstrap
+"Curvature recomputed (25 m, one algorithm)",feature definition,hybrid,Indonesia,0.95,166,40,0.9518072289156626,0.90625,0.9868421052631579,15,0.8,12 km block bootstrap
+"Curvature recomputed (25 m, one algorithm)",feature definition,hybrid,Washington,0.9,7520,1793,0.8702127659574468,0.8422822432905375,0.8943993576261563,31,0.46458449525934187,12 km block bootstrap
+"Curvature recomputed (25 m, one algorithm)",feature definition,hybrid,Washington,0.95,7520,1793,0.9113031914893617,0.8940520017071635,0.9262938576715908,31,0.6296709425543782,12 km block bootstrap
+"All features recomputed (25 m, one algorithm)",feature definition,per_region,Indonesia,0.9,174,38,0.8103448275862069,0.6808465939567316,0.9086319595520103,16,0.13157894736842105,12 km block bootstrap
+"All features recomputed (25 m, one algorithm)",feature definition,per_region,Indonesia,0.95,174,38,0.8275862068965517,0.7065851991668837,0.9181040784432345,16,0.21052631578947367,12 km block bootstrap
+"All features recomputed (25 m, one algorithm)",feature definition,per_region,Washington,0.9,7726,1757,0.931012166709811,0.9197646773611624,0.9405640861026678,31,0.7820147979510529,12 km block bootstrap
+"All features recomputed (25 m, one algorithm)",feature definition,per_region,Washington,0.95,7726,1757,0.976831478125809,0.9713317226481458,0.9813638490846766,31,0.9123505976095617,12 km block bootstrap
+"All features recomputed (25 m, one algorithm)",feature definition,hybrid,Indonesia,0.9,174,38,0.9022988505747126,0.8380935613682092,0.9520977609997395,16,0.5789473684210527,12 km block bootstrap
+"All features recomputed (25 m, one algorithm)",feature definition,hybrid,Indonesia,0.95,174,38,0.9540229885057471,0.9103440544301841,0.9835164835164835,16,0.8157894736842105,12 km block bootstrap
+"All features recomputed (25 m, one algorithm)",feature definition,hybrid,Washington,0.9,7726,1757,0.8823453274657003,0.8532662073383842,0.9062720083083265,31,0.4928856004553216,12 km block bootstrap
+"All features recomputed (25 m, one algorithm)",feature definition,hybrid,Washington,0.95,7726,1757,0.9224695832254725,0.9056102494986757,0.9366489996202765,31,0.6602162777461582,12 km block bootstrap
+Focal mean 375 m,spatial support,per_region,Indonesia,0.9,75,7,0.9066666666666666,0.8301886792452831,0.9726027397260274,8,0.0,12 km block bootstrap
+Focal mean 375 m,spatial support,per_region,Indonesia,0.95,75,7,0.9066666666666666,0.8301886792452831,0.9726027397260274,8,0.0,12 km block bootstrap
+Focal mean 375 m,spatial support,per_region,Washington,0.9,6971,1455,0.961555013627887,0.9512976500755232,0.9696313289534936,31,0.8542955326460481,12 km block bootstrap
+Focal mean 375 m,spatial support,per_region,Washington,0.95,6971,1455,0.9918232678238417,0.9880417447759225,0.9947936629486184,31,0.9670103092783505,12 km block bootstrap
+Focal mean 375 m,spatial support,hybrid,Indonesia,0.9,75,7,0.96,0.9242424242424242,0.9868421052631579,8,0.8571428571428571,12 km block bootstrap
+Focal mean 375 m,spatial support,hybrid,Indonesia,0.95,75,7,0.9866666666666667,0.9680851063829787,1.0,8,0.8571428571428571,12 km block bootstrap
+Focal mean 375 m,spatial support,hybrid,Washington,0.9,6971,1455,0.9365944627743509,0.9201809886605244,0.949419640725919,31,0.7402061855670103,12 km block bootstrap
+Focal mean 375 m,spatial support,hybrid,Washington,0.95,6971,1455,0.9657151054368096,0.9556276431420773,0.9734136283566216,31,0.8412371134020619,12 km block bootstrap
+Focal mean 750 m (slope-unit scale),spatial support,per_region,Indonesia,0.9,52,6,0.8846153846153846,0.8554216867469879,1.0,5,0.0,12 km block bootstrap
+Focal mean 750 m (slope-unit scale),spatial support,per_region,Indonesia,0.95,52,6,0.8846153846153846,0.8554216867469879,1.0,5,0.0,12 km block bootstrap
+Focal mean 750 m (slope-unit scale),spatial support,per_region,Washington,0.9,7422,1989,0.9548639180813797,0.9408713099887352,0.9652900013581605,30,0.8597285067873304,12 km block bootstrap
+Focal mean 750 m (slope-unit scale),spatial support,per_region,Washington,0.95,7422,1989,0.9892212341686877,0.9845070225346855,0.9923906323233437,30,0.963298139768728,12 km block bootstrap
+Focal mean 750 m (slope-unit scale),spatial support,hybrid,Indonesia,0.9,52,6,0.9807692307692307,0.9565217391304348,1.0,5,0.8333333333333334,12 km block bootstrap
+Focal mean 750 m (slope-unit scale),spatial support,hybrid,Indonesia,0.95,52,6,0.9807692307692307,0.9565217391304348,1.0,5,0.8333333333333334,12 km block bootstrap
+Focal mean 750 m (slope-unit scale),spatial support,hybrid,Washington,0.9,7422,1989,0.9182161142549178,0.8969407080216412,0.9342763028147971,30,0.7119155354449472,12 km block bootstrap
+Focal mean 750 m (slope-unit scale),spatial support,hybrid,Washington,0.95,7422,1989,0.9571544058205336,0.9416751834371612,0.9692364657640442,30,0.8416289592760181,12 km block bootstrap
+"Focal mean 1,500 m",spatial support,per_region,Indonesia,0.9,37,5,0.8648648648648649,0.8235294117647058,1.0,3,0.0,12 km block bootstrap
+"Focal mean 1,500 m",spatial support,per_region,Indonesia,0.95,37,5,0.8648648648648649,0.8235294117647058,1.0,3,0.0,12 km block bootstrap
+"Focal mean 1,500 m",spatial support,per_region,Washington,0.9,7890,2555,0.9333333333333333,0.9205464330656071,0.9438833365176483,29,0.8140900195694716,12 km block bootstrap
+"Focal mean 1,500 m",spatial support,per_region,Washington,0.95,7890,2555,0.985424588086185,0.9806938161188179,0.9893683836792969,29,0.9561643835616438,12 km block bootstrap
+"Focal mean 1,500 m",spatial support,hybrid,Indonesia,0.9,37,5,0.972972972972973,0.9375,1.0,3,0.8,12 km block bootstrap
+"Focal mean 1,500 m",spatial support,hybrid,Indonesia,0.95,37,5,0.972972972972973,0.9375,1.0,3,0.8,12 km block bootstrap
+"Focal mean 1,500 m",spatial support,hybrid,Washington,0.9,7890,2555,0.9055766793409379,0.8861898204292645,0.9227661903168584,29,0.7170254403131116,12 km block bootstrap
+"Focal mean 1,500 m",spatial support,hybrid,Washington,0.95,7890,2555,0.9485424588086185,0.9318749219265147,0.9627543770957356,29,0.8410958904109589,12 km block bootstrap

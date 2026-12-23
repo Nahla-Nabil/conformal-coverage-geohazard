@@ -1,0 +1,33 @@
+file,region,bin,nominal,gap,cohens_h,tier
+results/mondrian_slope_stratified.csv,Indonesia,low,0.9,-0.1275449101796407,-0.35101322799240897,small
+results/mondrian_slope_stratified.csv,Washington,low,0.9,0.0191811777216536,0.06697679962189707,negligible
+results/mondrian_slope_stratified.csv,Indonesia,low,0.95,-0.1655688622754491,-0.5146476874537469,medium
+results/mondrian_slope_stratified.csv,Washington,low,0.95,0.0195600159510833,0.10029065534633208,negligible
+results/mondrian_slope_stratified.csv,Indonesia,mid,0.9,-0.0192052980132451,-0.06153306742215392,negligible
+results/mondrian_slope_stratified.csv,Washington,mid,0.9,0.0031587697423108,0.010604399378086438,negligible
+results/mondrian_slope_stratified.csv,Indonesia,mid,0.95,-0.0096026490066224,-0.042231562876968276,negligible
+results/mondrian_slope_stratified.csv,Washington,mid,0.95,0.0105153782211139,0.05094917091170359,negligible
+results/mondrian_slope_stratified.csv,Indonesia,high,0.9,0.0101027397260273,0.03447489479605226,negligible
+results/mondrian_slope_stratified.csv,Washington,high,0.9,-0.0085738011210296,-0.028058210762002656,negligible
+results/mondrian_slope_stratified.csv,Indonesia,high,0.95,0.002054794520548,0.00952178632575773,negligible
+results/mondrian_slope_stratified.csv,Washington,high,0.95,-0.003698705971905,-0.016684233112239433,negligible
+results/mondrian_curvature_stratified_washington.csv,Washington (curvature),low,0.9,0.0117959617428267,0.04041990877914259,negligible
+results/mondrian_curvature_stratified_washington.csv,Washington (curvature),low,0.95,0.0207757704569607,0.10743730642859584,negligible
+results/mondrian_curvature_stratified_washington.csv,Washington (curvature),mid,0.9,0.0114751241613662,0.039289498828830816,negligible
+results/mondrian_curvature_stratified_washington.csv,Washington (curvature),mid,0.95,0.0107911475124161,0.05236760401934237,negligible
+results/mondrian_curvature_stratified_washington.csv,Washington (curvature),high,0.9,-0.0344908364337881,-0.10748209262126629,negligible
+results/mondrian_curvature_stratified_washington.csv,Washington (curvature),high,0.95,-0.0162808322998483,-0.06973914706157958,negligible
+results/mondrian_curvature_stratified_indonesia.csv,Indonesia (curvature),low,0.9,0.0056603773584905,0.019112608578241375,negligible
+results/mondrian_curvature_stratified_indonesia.csv,Indonesia (curvature),low,0.95,0.0216981132075472,0.11295586817435499,negligible
+results/mondrian_curvature_stratified_indonesia.csv,Indonesia (curvature),mid,0.9,0.0034749034749034,0.01167413263341821,negligible
+results/mondrian_curvature_stratified_indonesia.csv,Indonesia (curvature),mid,0.95,-0.004054054054054,-0.018258148566038468,negligible
+results/mondrian_curvature_stratified_indonesia.csv,Indonesia (curvature),high,0.9,-0.0433823529411765,-0.13319203007268943,negligible
+results/mondrian_curvature_stratified_indonesia.csv,Indonesia (curvature),high,0.95,-0.0419117647058823,-0.16500712707175413,negligible
+results/cross_stratification_2x2_summary.csv,Indonesia (slope (own SHAP-domi),low,0.95,-0.1655688622754491,-0.5146476874537469,medium
+results/cross_stratification_2x2_summary.csv,Indonesia (curvature (other var),high,0.9,-0.0433823529411765,-0.13319203007268943,negligible
+results/cross_stratification_2x2_summary.csv,Washington (curvature (own SHAP-),high,0.9,-0.0344908364337881,-0.10748209262126629,negligible
+results/cross_stratification_2x2_summary.csv,Washington (slope (other variabl),low,0.95,0.0195600159510833,0.10029065534633208,negligible
+results/lowbin_region_difference_bootstrap_ci.csv,WA vs Indo (region diff),low,0.9,0.1467260879012943,0.41799002761430604,small
+results/lowbin_region_difference_bootstrap_ci.csv,WA vs Indo (region diff),low,0.95,0.1851288782265324,0.614938342800079,medium
+results/mondrian_slope_stratified_washington_dated_lowbin_exploratory.csv,"Washington (dated, exploratory)",low,0.9,-0.0137254901960784,-0.04444932449528016,negligible
+results/mondrian_slope_stratified_washington_dated_lowbin_exploratory.csv,"Washington (dated, exploratory)",low,0.95,0.0107843137254902,0.0523323963950606,negligible

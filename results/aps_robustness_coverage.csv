@@ -1,0 +1,5 @@
+nominal_coverage,q_hat,dataset,n_total,n_covered,empirical_coverage,avg_set_size,set_size_dist,coverage_gap
+0.9,1.0,Italy test (in-distribution),1104,1104,1.0,2.0,"{0: 0, 1: 0, 2: 1104}",0.09999999999999998
+0.9,1.0,Indonesia (out-of-distribution),1486,1486,1.0,2.0,"{0: 0, 1: 0, 2: 1486}",0.09999999999999998
+0.95,1.0,Italy test (in-distribution),1104,1104,1.0,2.0,"{0: 0, 1: 0, 2: 1104}",0.050000000000000044
+0.95,1.0,Indonesia (out-of-distribution),1486,1486,1.0,2.0,"{0: 0, 1: 0, 2: 1486}",0.050000000000000044

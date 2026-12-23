@@ -1,0 +1,5 @@
+stratum,nominal_coverage,n,empirical_coverage,individual_point_ci_lower,individual_point_ci_upper,individual_point_ci_width,spatial_block_ci_lower,spatial_block_ci_upper,spatial_block_ci_width,nominal_excluded_individual_point,nominal_excluded_spatial_block
+Indonesia low-slope,0.9,167.0,0.7724550898203593,0.7065868263473054,0.8323353293413174,0.12574850299401197,0.633087443089007,0.8789821758783645,0.24589473278935747,True,True
+Indonesia low-slope,0.95,167.0,0.7844311377245509,0.718562874251497,0.844311377245509,0.12574850299401197,0.6547619047619048,0.8865291898123885,0.23176728505048372,True,True
+Washington low-slope,,,,,,,,,,,NOT TESTABLE -- Washington pseudo-absence point coordinates were never persisted (see module docstring)
+Washington-minus-Indonesia region difference,,,,,,,,,,,NOT TESTABLE -- requires Washington point coordinates (see above)

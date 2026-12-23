@@ -1,0 +1,5 @@
+region,stratification,worst_bin,worst_nominal,worst_n,worst_coverage_gap,ci_95_lower,ci_95_upper,ci_excludes_nominal,effect_size_cohens_h
+Indonesia,slope (own SHAP-dominant variable),low,0.95,167,-0.1655688622754491,0.718562874251497,0.844311377245509,True,-0.5146476874537469
+Indonesia,curvature (other variable),high,0.9,544,-0.0433823529411765,0.8253676470588235,0.8860294117647058,True,-0.13319203007268943
+Washington,curvature (own SHAP-dominant variable),high,0.9,7257,-0.0344908364337881,0.8576546782416977,0.8732258509025769,True,-0.10748209262126629
+Washington,slope (other variable),low,0.95,7523,0.0195600159510833,0.9657051708095176,0.9734148610926492,True,0.10029065534633208

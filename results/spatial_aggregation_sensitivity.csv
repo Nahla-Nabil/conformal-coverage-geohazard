@@ -1,0 +1,9 @@
+cell_size_m,aggregation_rule,stratum,nominal_coverage,q_hat_used,n_cells,n_covered,empirical_coverage,coverage_gap,flag_small_n,orig_pointlevel_coverage,n_total_cells_all_strata,n_mixed_label_cells
+750.0,"cell-mean predictors, any-positive label",pooled (all cells),0.9,0.72,976,873,0.8944672131147541,-0.005532786885245944,False,0.8869448183041723,976,128
+750.0,"cell-mean predictors, any-positive label",low-slope cells,0.9,0.7266666666666667,107,92,0.8598130841121495,-0.040186915887850505,False,0.7724550898203593,976,128
+750.0,"cell-mean predictors, any-positive label",pooled (all cells),0.95,0.79,976,924,0.9467213114754098,-0.003278688524590123,False,0.9353970390309556,976,128
+750.0,"cell-mean predictors, any-positive label",low-slope cells,0.95,0.8200000000000001,107,94,0.8785046728971962,-0.07149532710280371,False,0.7844311377245509,976,128
+750.0,"cell-mean predictors, any-positive label",mid-slope cells,0.9,0.7233333333333334,102,90,0.8823529411764706,-0.01764705882352946,False,,976,128
+750.0,"cell-mean predictors, any-positive label",mid-slope cells,0.95,0.7966666666666666,102,94,0.9215686274509803,-0.028431372549019618,False,,976,128
+750.0,"cell-mean predictors, any-positive label",high-slope cells,0.9,0.7233333333333334,767,697,0.9087353324641461,0.00873533246414604,False,,976,128
+750.0,"cell-mean predictors, any-positive label",high-slope cells,0.95,0.7833333333333333,767,735,0.9582790091264668,0.00827900912646684,False,,976,128

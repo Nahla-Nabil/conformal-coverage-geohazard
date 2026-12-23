@@ -1,0 +1,4 @@
+true_label,Point prediction wrong,Total
+True label = 0 (no landslide),30,30
+True label = 1 (landslide),66,66
+Total,96,96

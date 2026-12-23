@@ -1,0 +1,5 @@
+label,rank,p_value,bh_critical_value,margin_(crit_minus_p),passes_own_rank_threshold,bh_reject_h0_final,fragile_within_0.001
+binomial_indonesia_95,1,0.012289440527976966,0.0125,0.0002105594720230343,True,True,True
+ztest_italy_vs_indonesia_95,2,0.01519769315020314,0.025,0.009802306849796862,True,True,False
+binomial_indonesia_90,3,0.10016943805253539,0.037500000000000006,-0.06266943805253539,False,False,False
+ztest_italy_vs_indonesia_90,4,0.10424215452146868,0.05,-0.054242154521468675,False,False,False

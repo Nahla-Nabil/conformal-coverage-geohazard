@@ -1,0 +1,4 @@
+region,n,positive_rate,centroid_lon,centroid_lat,source_citation
+Italy (Umbria),7360,0.48831521739130435,12.444169876694685,42.930418603937795,"Alvioli, M., Loche, M., Jacobs et al. (2024). Earth-Science Reviews, 258, 104927."
+Indonesia (Pacitan),1486,0.5,111.17903334969336,-8.113569808398736,"Samodra, G. et al. (2024). Data in Brief, 57, 111155. Mendeley DOI 10.17632/vrtx3w6mjd.1."
+Washington (North Cascades),12200,1.0,-121.80336562374539,48.009986135632786,"Belair, Mirus, Luna & Jones (2025). USGS data release, DOI 10.5066/P14AJF8I (Bulletin 82 WA WGS LiDAR subset)."

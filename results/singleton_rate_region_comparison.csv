@@ -1,0 +1,2 @@
+comparison,nominal_coverage,n_indonesia,x_singleton_indonesia,p_singleton_indonesia,n_washington,x_singleton_washington,p_singleton_washington,z_statistic,p_value_float64,p_value_log10,cohens_h,effect_tier
+singleton_rate: Indonesia low-slope bin vs Washington low-slope bin,0.95,167,151,0.9041916167664671,7523,1729,0.2298285258540476,20.055973084417776,0.0,-88.7471294654182,1.5122450031995498,large

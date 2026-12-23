@@ -1,0 +1,33 @@
+# --- Source data, downloaded by the user (see README "Data") -----------------
+#   Italy:      https://geomorphology.irpi.cnr.it/tools/slope-units (no licence stated; not redistributed)
+#   Indonesia:  https://data.mendeley.com/datasets/vrtx3w6mjd (DOI 10.17632/vrtx3w6mjd.1, CC BY 4.0)
+#   Washington: USGS "Landslide Inventories across the United States" ver. 3.0
+#               (DOI 10.5066/P14AJF8I, CC0) + USGS 3DEP 1/3 arc-second DEM
+data/italy_raw/
+data/italy/
+data/indonesia/rasters/
+data/washington/rasters/
+
+# --- Tables rebuilt locally with the Italian rows (scripts/build_italy_rows.py)
+data/combined_common4_predictors.csv
+data/combined_common4_predictors_3region.csv
+# Row-level Italian test labels and predictions (scripts/classifier_performance.py)
+results/italy_test_predictions.csv
+
+# --- Derived point data with coordinates (regenerate via scripts/rev1_coordinates.py)
+data/rev1/
+
+# --- Large derived binaries (re-trained by the scripts) ----------------------
+results/model_rf.joblib
+results/rf_model_italy.joblib
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# --- OS ----------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini

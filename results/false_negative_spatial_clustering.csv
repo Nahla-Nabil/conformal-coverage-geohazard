@@ -1,0 +1,2 @@
+n_failure_points,observed_mean_nn_distance_m,baseline_n_repeats,baseline_pool_n,baseline_mean_nn_distance_m,baseline_std_nn_distance_m,baseline_min_nn_distance_m,baseline_max_nn_distance_m,z_score,p_value_one_sided,verdict
+66,1703.5315400390648,100,743,1885.7926377379688,158.22648081613033,1512.4682509131737,2281.1311909852143,-1.151900091304587,0.12871287128712872,NOT significantly different from a random spatial subset

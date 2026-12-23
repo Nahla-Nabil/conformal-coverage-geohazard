@@ -1,0 +1,15 @@
+# Versions used to produce the published results (Python 3.12.10).
+numpy==2.5.1
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.9.0
+joblib==1.5.3
+shap==0.52.0
+geopandas==1.1.4
+shapely==2.1.2
+pyproj==3.7.2
+rasterio==1.5.1
+matplotlib==3.11.0
+matplotlib-scalebar==0.9.0
+contextily==1.7.1
+pillow==12.3.0

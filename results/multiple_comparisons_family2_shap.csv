@@ -1,0 +1,5 @@
+label,rank,p_value,bh_critical_value,margin_(crit_minus_p),passes_own_rank_threshold,bh_reject_h0_final,fragile_within_0.001
+slope,1,2.0427211534261358e-13,0.0125,0.012499999999795728,True,True,False
+curvature,2,0.0004835379612805,0.025,0.024516462038719503,True,True,False
+northness,3,0.6779704152734263,0.037500000000000006,-0.6404704152734263,False,False,False
+eastness,4,0.8934793513742207,0.05,-0.8434793513742207,False,False,False

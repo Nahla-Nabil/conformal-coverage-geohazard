@@ -1,0 +1,11 @@
+region,feature_set,n_features,model,blocked_cv_auc,n_blocks,n
+Italy,4 common,4,RF,0.6548407004534318,52,7360
+Italy,4 common,4,HGB,0.6666604235949986,52,7360
+Italy,all 19,19,RF,0.7613555193629791,52,7360
+Italy,all 19,19,HGB,0.7561114130442812,52,7360
+Indonesia,4 common,4,RF,0.6749998641424947,18,1486
+Indonesia,4 common,4,HGB,0.665683662138687,18,1486
+Indonesia,all 11 layers,35,RF,0.7061900302328236,18,1486
+Indonesia,all 11 layers,35,HGB,0.6875223032738036,18,1486
+Washington,4 common,4,RF,0.7126619743048438,33,24380
+Washington,4 common,4,HGB,0.7387244517184502,33,24380
