@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="#highlights">Highlights</a> ·
-  <a href="#key-results">Key results</a> ·
-  <a href="#figures">Figures</a> ·
-  <a href="#data">Data</a> ·
-  <a href="#quick-start">Quick start</a> ·
-  <a href="#reproducibility">Reproducibility</a> ·
-  <a href="#citation">Citation</a>
+  <a href="#-highlights">Highlights</a> ·
+  <a href="#-key-results">Key results</a> ·
+  <a href="#-figures">Figures</a> ·
+  <a href="#-data">Data</a> ·
+  <a href="#-quick-start">Quick start</a> ·
+  <a href="#-reproducibility">Reproducibility</a> ·
+  <a href="#-citation">Citation</a>
 </p>
 
 ---
@@ -280,4 +280,4 @@ Jones, with elevation from USGS 3DEP.
 MIT License (see `LICENSE`). It covers the analysis code in this repository (`scripts/`) and the derived results and
 figures produced by it. It does not cover the source datasets, which remain under their own terms: Italy (Alvioli et
 al., 2024; licence not stated by the source, not redistributed here), Indonesia (Samodra et al., 2024, Mendeley Data,
-CC BY 4.0) and Washington (Belair et al., USGS data release, CC0 1.0). See [Data](#data) above.
+CC BY 4.0) and Washington (Belair et al., USGS data release, CC0 1.0). See [Data](#-data) above.
