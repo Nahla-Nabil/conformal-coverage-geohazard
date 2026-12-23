@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="#-the-story-in-five-steps">The story</a> ·
-  <a href="#-key-results">Key results</a> ·
-  <a href="#-figures">Figures</a> ·
-  <a href="#-data">Data</a> ·
-  <a href="#-quick-start">Quick start</a> ·
-  <a href="#-reproducibility">Reproducibility</a> ·
-  <a href="#-citation">Citation</a>
+  <a href="#1-highlights">Highlights</a> ·
+  <a href="#2-key-results">Key results</a> ·
+  <a href="#4-figures">Figures</a> ·
+  <a href="#5-data">Data</a> ·
+  <a href="#6-quick-start">Quick start</a> ·
+  <a href="#7-reproducibility">Reproducibility</a> ·
+  <a href="#9-citation">Citation</a>
 </p>
 
 ---
@@ -34,51 +34,63 @@ This repository holds the analysis code, result files and figures for the paper,
 citation will be added here once it is published.
 
 <p align="center">
-  <img src="figures/graphical_abstract_elsevier.png" alt="Graphical abstract: pooled coverage passes, gentle-slope landslides are missed, the model under-predicts them, an excess of single-label sets flags the stratum and 20-100 target labels repair it" width="100%">
+  <img src="figures/graphical_abstract_elsevier.png" alt="Graphical abstract: pooled coverage looks fine, gentle-slope landslides are missed, the model under-predicts them, an excess of single-label sets flags the stratum and 20-100 target labels repair it" width="100%">
 </p>
 
-## 🧭 The story in five steps
+## 1. Highlights
 
-| | Step | What we found |
-|:-:|---|---|
-| 1️⃣ | **The standard check looks fine** | Pooled coverage on the target regions falls only **0.6–3.3 points** below nominal across 21 training splits. |
-| 2️⃣ | **A hidden stratum fails** | Slope-stratified (Mondrian) evaluation exposes the low-slope stratum: in Indonesia only **4 of 40** landslides (0.10) are covered at 95%, against 0.92 in distribution. |
-| 3️⃣ | **Harmonization decides who fails** | Under per-region scaling Indonesia fails. Under source-unit scaling Indonesia passes and Washington fails instead, a failure carried by depositional fans. |
-| 4️⃣ | **It can be seen without labels** | An excess of single-label sets over the source flags the failing strata (Spearman **ρ = 0.77** over 504 conditions). Covariate- and label-shift weighting do not repair it. |
-| 5️⃣ | **A few local labels repair it** | Calibrating on **20–100** labelled low-slope target points restores stratum coverage to **0.953–0.977**, mainly by replacing confident errors with two-class sets. Landslide coverage stays below nominal (0.81–0.91). |
+<p align="center">
+  <img src="assets/highlights.png" alt="Highlights. 01 The standard check looks fine: pooled coverage 0.6-3.3 points below nominal. 02 A hidden stratum fails: 4 of 40 low-slope landslides covered in Indonesia. 03 Harmonization decides which region fails: Washington low-slope stratum 0.909 under source-unit scaling. 04 The failure is visible without labels: Spearman rho 0.77 over 504 conditions. 05 A few local labels repair the stratum: 20-100 target labels." width="100%">
+</p>
+
+<details>
+<summary>Text version of the highlights</summary>
+
+1. **The standard check looks fine.** Pooled coverage on the target regions falls only 0.6–3.3 points below nominal
+   across 21 training splits.
+2. **A hidden stratum fails.** Slope-stratified (Mondrian) evaluation exposes the low-slope stratum: in Indonesia only
+   4 of 40 landslides (0.10) are covered at 95%, against 0.92 in distribution.
+3. **Harmonization decides which region fails.** Under per-region scaling Indonesia fails. Under source-unit scaling
+   Indonesia passes and Washington fails instead, a failure carried by depositional fans.
+4. **The failure is visible without labels.** An excess of single-label sets over the source flags the failing strata
+   (Spearman ρ = 0.77 over 504 conditions). Covariate- and label-shift weighting do not repair it.
+5. **A few local labels repair the stratum.** Calibrating on 20–100 labelled low-slope target points restores stratum
+   coverage to 0.953–0.977, mainly by replacing confident errors with two-class sets. Landslide coverage stays below
+   nominal (0.81–0.91).
+</details>
 
 > [!TIP]
 > **Takeaway for practitioners:** check a transferred conformal predictor **by stratum and by class**, under more
 > than one harmonization, before trusting its pooled coverage.
 
-## 📊 Key results
+## 2. Key results
 
-<sub>95% nominal coverage. ✅ at or above the target · ⚠️ short of it by a smaller margin · ❌ clearly short of it.</sub>
+<sub>All values at 95% nominal coverage. Nominal: the 0.95 target that conformal prediction promises.</sub>
 
-| Finding | 🟠 Indonesia (per-region scaling) | 🟢 Washington (source-unit scaling) | Reference |
+| Finding | ![Indonesia](https://img.shields.io/badge/Indonesia-eb6834)<br>per-region scaling | ![Washington](https://img.shields.io/badge/Washington-1a9e72)<br>source-unit scaling | Reference |
 |---|---|---|---|
-| Pooled shortfall, mean over 21 training splits | ⚠️ 0.6–3.3 points below nominal, all regions and schemes | | Table 3, Table S5 |
-| Low-slope stratum coverage [12 km block interval] | ❌ 0.784 [0.654, 0.889] | ❌ 0.909 [0.891, 0.924] | Table 4 |
-| Low-slope landslides covered | ❌ 0.10 (4 of 40) | ❌ 0.62 | 🔵 Italy in distribution: 0.92 |
+| Pooled shortfall, mean over 21 training splits | 0.6–3.3 points below nominal, all regions and schemes | | Table 3, Table S5 |
+| Low-slope stratum coverage [12 km block interval] | **0.784** [0.654, 0.889], below nominal | **0.909** [0.891, 0.924], below nominal | Table 4 |
+| Low-slope landslides covered | **0.10** (4 of 40) | **0.62** | ![Italy](https://img.shields.io/badge/Italy-2a78d6) in distribution: 0.92 |
 | Single-label sets in the failing stratum | 90% | 62% | Section 4.2, Table S10 |
 | Label-free warning (singleton excess vs shortfall, 504 conditions) | Spearman ρ = 0.77, AUC 0.89; 74% of the shortfall is arithmetic | | Figure 10, Table S16 |
-| Covariate- or label-shift weighting | ❌ does not repair | ❌ does not repair | Section 4.9, Table S15 |
-| Washington without depositional fans (pre-registered deviation 11) | | ✅ stratum 0.991 [0.987, 0.994] · ⚠️ remaining low-slope landslides 0.75 (Washington-trained model: 0.80) | Section 4.6, Table S17 |
-| Calibration on 20–100 labelled low-slope target points | ✅ stratum 0.955–0.976 · ⚠️ landslides 0.82–0.90 | ✅ stratum 0.953–0.977 · ⚠️ landslides 0.81–0.91 | Figure 9, Table S7 |
+| Covariate- or label-shift weighting | does not repair | does not repair | Section 4.9, Table S15 |
+| Washington without depositional fans (pre-registered deviation 11) | | stratum 0.991 [0.987, 0.994], at nominal; remaining low-slope landslides 0.75 (Washington-trained model: 0.80) | Section 4.6, Table S17 |
+| Calibration on 20–100 labelled low-slope target points | stratum 0.955–0.976, restored; landslides 0.82–0.90 | stratum 0.953–0.977, restored; landslides 0.81–0.91 | Figure 9, Table S7 |
 
 Which region fails depends on the harmonization step for tree ensembles; the pre-registered Italian-scaler variants
 reproduce the reversal. Of the data-construction factors changed one at a time, only slope-unit-scale averaging
 substantially reduces the failure. The Washington stratum failure is carried by depositional fans, a landslide type
 absent from the Italian labels; it is not caused by pseudo-absences drawn far from the mapped landslides.
 
-## 🗺️ Study design
+## 3. Study design
 
 <p align="center">
   <img src="figures/fig0_workflow.png" alt="Study workflow: three datasets reduced to four shared features under two harmonizations, random forest and split conformal calibration on Italy, five analysis branches" width="62%">
 </p>
 
-A random forest (300 trees) is split-conformally calibrated with the LAC score on **🔵 7,360 slope units in Umbria,
-Italy**, and evaluated on **🟠 1,486 points in Pacitan, Indonesia** and **🟢 24,380 points in the North Cascades,
+A random forest (300 trees) is split-conformally calibrated with the LAC score on **7,360 slope units in Umbria,
+Italy**, and evaluated on **1,486 points in Pacitan, Indonesia** and **24,380 points in the North Cascades,
 Washington, USA**, using four shared terrain features (slope, curvature, northness, eastness) under two
 harmonization schemes.
 
@@ -91,45 +103,45 @@ harmonization schemes.
   </tr>
 </table>
 
-## 🖼️ Figures
+## 4. Figures
 
 <table>
   <tr>
     <td width="50%"><img src="figures/fig_rev1_terciles_two_schemes.png" alt="Coverage by slope tercile under both schemes"><br>
-      <sub><b>① The failure moves with harmonization.</b> Coverage by slope tercile; filled markers: 12 km block interval
+      <sub><b>Figure 6. The failure moves with harmonization.</b> Coverage by slope tercile; filled markers: 12 km block interval
       below nominal.</sub></td>
     <td width="50%"><img src="figures/fig_rev1_conditional_coverage.png" alt="Coverage along slope by class"><br>
-      <sub><b>② It falls on landslides on gentle slopes.</b> Coverage along slope, landslide and non-landslide points.</sub></td>
+      <sub><b>Figure 7. It falls on landslides on gentle slopes.</b> Coverage along slope, landslide and non-landslide points.</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src="figures/fig_rev1_warning_signal.png" alt="Label-free warning signal: singleton excess against coverage shortfall"><br>
-      <sub><b>③ Visible without labels.</b> Excess of single-label sets over the source against the coverage shortfall,
+      <sub><b>Figure 10. Visible without labels.</b> Excess of single-label sets over the source against the coverage shortfall,
       504 conditions.</sub></td>
     <td width="50%"><img src="figures/fig_rev1_recalibration_3arm.png" alt="Source-only, target-only and mixed recalibration of the low-slope stratum"><br>
-      <sub><b>④ Repaired with target labels.</b> Target-only calibration restores coverage, mostly through
+      <sub><b>Figure 9. Repaired with target labels.</b> Target-only calibration restores coverage, mostly through
       two-class sets; mixing with source scores does not.</sub></td>
   </tr>
 </table>
 
 <details>
-<summary><b>➕ Factor decomposition (Figure 8)</b>: which data-construction choice drives the failure?</summary>
+<summary><b>Figure 8. Factor decomposition</b>: which data-construction choice drives the failure?</summary>
 <p align="center"><img src="figures/fig_rev1_factor_decomposition.png" alt="Low-slope coverage when one data-construction factor is changed at a time" width="70%"></p>
 </details>
 
-## 📦 Data
+## 5. Data
 
 | Region | Source | Licence | In this repository |
 |---|---|---|---|
-| 🔵 **Italy** (Umbria), 7,360 slope units | Alvioli et al. (2024), *Earth-Science Reviews* 258, 104927, [10.1016/j.earscirev.2024.104927](https://doi.org/10.1016/j.earscirev.2024.104927); download at [geomorphology.irpi.cnr.it/tools/slope-units](https://geomorphology.irpi.cnr.it/tools/slope-units) | none stated by the source | **not redistributed**; rebuilt locally (see Quick start) |
-| 🟠 **Indonesia** (Pacitan), 1,486 points | Samodra et al. (2024), *Data in Brief* 57, 111155; Mendeley Data [10.17632/vrtx3w6mjd.1](https://doi.org/10.17632/vrtx3w6mjd.1) | ![CC BY 4.0](https://img.shields.io/badge/-CC%20BY%204.0-1a9e72) | vectors and processed predictors |
-| 🟢 **Washington** (North Cascades), 24,380 points | Belair, Mirus, Luna & Jones (2019; ver. 3.0, February 2025), USGS *Landslide Inventories across the United States*, [10.5066/P14AJF8I](https://doi.org/10.5066/P14AJF8I); DEM: USGS 3DEP 1/3 arc-second | ![CC0](https://img.shields.io/badge/-CC0%201.0-1a9e72) | presence points and processed predictors |
+| ![Italy](https://img.shields.io/badge/Italy-2a78d6)<br>Umbria, 7,360 slope units | Alvioli et al. (2024), *Earth-Science Reviews* 258, 104927, [10.1016/j.earscirev.2024.104927](https://doi.org/10.1016/j.earscirev.2024.104927); download at [geomorphology.irpi.cnr.it/tools/slope-units](https://geomorphology.irpi.cnr.it/tools/slope-units) | none stated by the source | **not redistributed**; rebuilt locally (see Quick start) |
+| ![Indonesia](https://img.shields.io/badge/Indonesia-eb6834)<br>Pacitan, 1,486 points | Samodra et al. (2024), *Data in Brief* 57, 111155; Mendeley Data [10.17632/vrtx3w6mjd.1](https://doi.org/10.17632/vrtx3w6mjd.1) | CC BY 4.0 | vectors and processed predictors |
+| ![Washington](https://img.shields.io/badge/Washington-1a9e72)<br>North Cascades, 24,380 points | Belair, Mirus, Luna & Jones (2019; ver. 3.0, February 2025), USGS *Landslide Inventories across the United States*, [10.5066/P14AJF8I](https://doi.org/10.5066/P14AJF8I); DEM: USGS 3DEP 1/3 arc-second | CC0 1.0 | presence points and processed predictors |
 
 > [!NOTE]
 > The Italian benchmark is not included because its source states no licence. `scripts/build_italy_rows.py` rebuilds
 > the two tables that need it from the authors' own download and verifies them byte for byte (SHA-256). Large rasters
 > and slope-unit geometry are not included either (see `.gitignore` for the sources).
 
-## 🚀 Quick start
+## 6. Quick start
 
 ```bash
 pip install -r requirements.txt
@@ -161,7 +173,7 @@ python scripts/rev1_wp3a_block_bootstrap.py
 `python scripts/pipeline_core.py` first; `render_classifier_performance_figure.py` also needs
 `python scripts/classifier_performance.py`, which writes the row-level Italian test predictions locally.</sub>
 
-## 🔁 Reproducibility
+## 7. Reproducibility
 
 Every revision script imports `scripts/rev1_common.py` and first calls `assert_baseline()`. It re-trains the model
 (random_state 42, fixed Italian split) and **stops unless the stored pooled and Mondrian coverage values are reproduced
@@ -171,13 +183,13 @@ logs every deviation (1–11).
 
 ```mermaid
 flowchart LR
-    D["📦 data/<br/>Italy slope units (rebuilt)<br/>Indonesia, Washington points"] --> C["⚙️ scripts/rev1_common.py<br/>split, scalers, LAC, Mondrian"]
-    C --> G{"🔒 assert_baseline()<br/>stored results reproduced<br/>to 1e-9?"}
-    G -- "no: stop" --> X["⛔ script aborts"]
-    G -- yes --> A["🧪 scripts/rev1_*.py<br/>pre-registered analyses,<br/>deviations 1-11 logged"]
-    P["📝 revision/preregistration.md<br/>reading rules fixed in advance"] -.-> A
-    A --> R["📊 results/rev1_*.csv"]
-    R --> F["🖼️ scripts/render_*.py<br/>figures/*.png"]
+    D["data/<br/>Italy slope units (rebuilt)<br/>Indonesia, Washington points"] --> C["scripts/rev1_common.py<br/>split, scalers, LAC, Mondrian"]
+    C --> G{"assert_baseline()<br/>stored results reproduced<br/>to 1e-9?"}
+    G -- "no: stop" --> X["script aborts"]
+    G -- yes --> A["scripts/rev1_*.py<br/>pre-registered analyses,<br/>deviations 1-11 logged"]
+    P["revision/preregistration.md<br/>reading rules fixed in advance"] -.-> A
+    A --> R["results/rev1_*.csv"]
+    R --> F["scripts/render_*.py<br/>figures/*.png"]
     classDef data fill:#2a78d6,stroke:#1d5aa3,color:#fff
     classDef core fill:#0e1a2b,stroke:#5d7fa6,color:#fff
     classDef gate fill:#8b4513,stroke:#5e2e0c,color:#fff
@@ -204,7 +216,7 @@ flowchart LR
   scaling.
 
 <details>
-<summary><b>📍 Where each reported result comes from</b> (paper item → script → result file)</summary>
+<summary><b>Where each reported result comes from</b> (paper item → script → result file)</summary>
 
 | Paper item | Script | Result file(s) |
 |---|---|---|
@@ -227,7 +239,7 @@ Scripts without the `rev1_` prefix produced the results of the originally submit
 reference.
 </details>
 
-## 🗂️ Repository layout
+## 8. Repository layout
 
 ```
 scripts/                     Analysis pipeline: rev1_* are the revision analyses, rev1_common.py the shared core,
@@ -236,10 +248,10 @@ results/                     Result CSVs (geometry-free); rev1_* belong to the r
 figures/                     Rendered figures, including the graphical abstract
 data/                        Indonesia and Washington data; the Italian rows are rebuilt locally
 revision/preregistration.md  Pre-registration of the revision analyses, with the deviations log
-assets/                      README banner (make_banner.py)
+assets/                      README banner and highlights panel (make_banner.py, make_highlights.py)
 ```
 
-## 📖 Citation
+## 9. Citation
 
 The DOI, volume and page numbers will be added once the article is published. Until then:
 
@@ -253,19 +265,19 @@ The DOI, volume and page numbers will be added once the article is published. Un
 }
 ```
 
-## 👩‍🔬 Author
+## 10. Author
 
 **Nahla Nabil Skaik** · Arab Open University – Kingdom of Bahrain
 
-## 🙏 Acknowledgements
+## 11. Acknowledgements
 
 The study builds on openly shared data: the Italian slope-unit benchmark of Alvioli et al. (2024), the Pacitan
 landslide dataset of Samodra et al. (2024) and the USGS landslide inventory compilation of Belair, Mirus, Luna and
 Jones, with elevation from USGS 3DEP.
 
-## ⚖️ License
+## 12. License
 
 MIT License (see `LICENSE`). It covers the analysis code in this repository (`scripts/`) and the derived results and
 figures produced by it. It does not cover the source datasets, which remain under their own terms: Italy (Alvioli et
 al., 2024; licence not stated by the source, not redistributed here), Indonesia (Samodra et al., 2024, Mendeley Data,
-CC BY 4.0) and Washington (Belair et al., USGS data release, CC0 1.0). See [Data](#-data) above.
+CC BY 4.0) and Washington (Belair et al., USGS data release, CC0 1.0). See [Data](#5-data) above.
