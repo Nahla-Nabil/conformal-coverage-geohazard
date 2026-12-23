@@ -24,9 +24,10 @@
 ---
 
 > [!IMPORTANT]
-> **A conformal predictor can pass the standard check and still fail where it matters.**
+> **A conformal predictor can look fine on the standard check and still fail where it matters.**
 > Calibrated in Italy and moved to Indonesia and Washington, a landslide model keeps its pooled 95% coverage within
-> a few points. Yet on gentle slopes it misses most landslides, a failure that only stratified evaluation reveals.
+> a few points. Yet on gentle slopes in Indonesia it covers only 4 of 40 landslides, a failure that only stratified
+> evaluation reveals.
 
 This repository holds the analysis code, result files and figures for the paper, accepted for publication in
 *Geodata and AI* (Elsevier) on 23 December 2026. The article will be **open access** under CC BY 4.0; its DOI and
@@ -40,11 +41,11 @@ citation will be added here once it is published.
 
 | | Step | What we found |
 |:-:|---|---|
-| 1️⃣ | **The standard check passes** | Pooled coverage on the target regions falls only **0.6–3.3 points** below nominal across 21 training splits. |
+| 1️⃣ | **The standard check looks fine** | Pooled coverage on the target regions falls only **0.6–3.3 points** below nominal across 21 training splits. |
 | 2️⃣ | **A hidden stratum fails** | Slope-stratified (Mondrian) evaluation exposes the low-slope stratum: in Indonesia only **4 of 40** landslides (0.10) are covered at 95%, against 0.92 in distribution. |
-| 3️⃣ | **The data pipeline decides who fails** | Under per-region scaling Indonesia fails. Under source-unit scaling Indonesia passes and Washington fails instead, a failure carried by depositional fans. |
+| 3️⃣ | **Harmonization decides who fails** | Under per-region scaling Indonesia fails. Under source-unit scaling Indonesia passes and Washington fails instead, a failure carried by depositional fans. |
 | 4️⃣ | **It can be seen without labels** | An excess of single-label sets over the source flags the failing strata (Spearman **ρ = 0.77** over 504 conditions). Covariate- and label-shift weighting do not repair it. |
-| 5️⃣ | **A few local labels repair it** | Calibrating on **20–100** labelled low-slope target points restores stratum coverage to **0.953–0.977**, mainly by replacing confident errors with two-class sets; landslide coverage reaches 0.81–0.91. |
+| 5️⃣ | **A few local labels repair it** | Calibrating on **20–100** labelled low-slope target points restores stratum coverage to **0.953–0.977**, mainly by replacing confident errors with two-class sets. Landslide coverage stays below nominal (0.81–0.91). |
 
 > [!TIP]
 > **Takeaway for practitioners:** check a transferred conformal predictor **by stratum and by class**, under more
@@ -52,11 +53,11 @@ citation will be added here once it is published.
 
 ## 📊 Key results
 
-<sub>95% nominal coverage. ✅ meets the target · ⚠️ improved but still below it · ❌ falls short.</sub>
+<sub>95% nominal coverage. ✅ at or above the target · ⚠️ short of it by a smaller margin · ❌ clearly short of it.</sub>
 
 | Finding | 🟠 Indonesia (per-region scaling) | 🟢 Washington (source-unit scaling) | Reference |
 |---|---|---|---|
-| Pooled shortfall, mean over 21 training splits | ✅ 0.6–3.3 points, all regions and schemes | | Table 3, Table S5 |
+| Pooled shortfall, mean over 21 training splits | ⚠️ 0.6–3.3 points below nominal, all regions and schemes | | Table 3, Table S5 |
 | Low-slope stratum coverage [12 km block interval] | ❌ 0.784 [0.654, 0.889] | ❌ 0.909 [0.891, 0.924] | Table 4 |
 | Low-slope landslides covered | ❌ 0.10 (4 of 40) | ❌ 0.62 | 🔵 Italy in distribution: 0.92 |
 | Single-label sets in the failing stratum | 90% | 62% | Section 4.2, Table S10 |
