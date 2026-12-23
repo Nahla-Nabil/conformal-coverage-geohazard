@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="#1-highlights">Highlights</a> ·
-  <a href="#2-key-results">Key results</a> ·
-  <a href="#4-figures">Figures</a> ·
-  <a href="#5-data">Data</a> ·
-  <a href="#6-quick-start">Quick start</a> ·
-  <a href="#7-reproducibility">Reproducibility</a> ·
-  <a href="#9-citation">Citation</a>
+  <a href="#highlights">Highlights</a> ·
+  <a href="#key-results">Key results</a> ·
+  <a href="#figures">Figures</a> ·
+  <a href="#data">Data</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#reproducibility">Reproducibility</a> ·
+  <a href="#citation">Citation</a>
 </p>
 
 ---
@@ -37,7 +37,7 @@ citation will be added here once it is published.
   <img src="figures/graphical_abstract_elsevier.png" alt="Graphical abstract: pooled coverage looks fine, gentle-slope landslides are missed, the model under-predicts them, an excess of single-label sets flags the stratum and 20-100 target labels repair it" width="100%">
 </p>
 
-## 1. Highlights
+## <img src="assets/sections/01.svg" alt="01" height="24"> Highlights
 
 <p align="center">
   <img src="assets/highlights.png" alt="Highlights. 01 The standard check looks fine: pooled coverage 0.6-3.3 points below nominal. 02 A hidden stratum fails: 4 of 40 low-slope landslides covered in Indonesia. 03 Harmonization decides which region fails: Washington low-slope stratum 0.909 under source-unit scaling. 04 The failure is visible without labels: Spearman rho 0.77 over 504 conditions. 05 A few local labels repair the stratum: 20-100 target labels." width="100%">
@@ -63,7 +63,7 @@ citation will be added here once it is published.
 > **Takeaway for practitioners:** check a transferred conformal predictor **by stratum and by class**, under more
 > than one harmonization, before trusting its pooled coverage.
 
-## 2. Key results
+## <img src="assets/sections/02.svg" alt="02" height="24"> Key results
 
 <sub>All values at 95% nominal coverage. Nominal: the 0.95 target that conformal prediction promises.</sub>
 
@@ -83,7 +83,7 @@ reproduce the reversal. Of the data-construction factors changed one at a time, 
 substantially reduces the failure. The Washington stratum failure is carried by depositional fans, a landslide type
 absent from the Italian labels; it is not caused by pseudo-absences drawn far from the mapped landslides.
 
-## 3. Study design
+## <img src="assets/sections/03.svg" alt="03" height="24"> Study design
 
 <p align="center">
   <img src="figures/fig0_workflow.png" alt="Study workflow: three datasets reduced to four shared features under two harmonizations, random forest and split conformal calibration on Italy, five analysis branches" width="62%">
@@ -103,7 +103,7 @@ harmonization schemes.
   </tr>
 </table>
 
-## 4. Figures
+## <img src="assets/sections/04.svg" alt="04" height="24"> Figures
 
 <table>
   <tr>
@@ -128,7 +128,7 @@ harmonization schemes.
 <p align="center"><img src="figures/fig_rev1_factor_decomposition.png" alt="Low-slope coverage when one data-construction factor is changed at a time" width="70%"></p>
 </details>
 
-## 5. Data
+## <img src="assets/sections/05.svg" alt="05" height="24"> Data
 
 | Region | Source | Licence | In this repository |
 |---|---|---|---|
@@ -141,7 +141,7 @@ harmonization schemes.
 > the two tables that need it from the authors' own download and verifies them byte for byte (SHA-256). Large rasters
 > and slope-unit geometry are not included either (see `.gitignore` for the sources).
 
-## 6. Quick start
+## <img src="assets/sections/06.svg" alt="06" height="24"> Quick start
 
 ```bash
 pip install -r requirements.txt
@@ -173,7 +173,7 @@ python scripts/rev1_wp3a_block_bootstrap.py
 `python scripts/pipeline_core.py` first; `render_classifier_performance_figure.py` also needs
 `python scripts/classifier_performance.py`, which writes the row-level Italian test predictions locally.</sub>
 
-## 7. Reproducibility
+## <img src="assets/sections/07.svg" alt="07" height="24"> Reproducibility
 
 Every revision script imports `scripts/rev1_common.py` and first calls `assert_baseline()`. It re-trains the model
 (random_state 42, fixed Italian split) and **stops unless the stored pooled and Mondrian coverage values are reproduced
@@ -239,7 +239,7 @@ Scripts without the `rev1_` prefix produced the results of the originally submit
 reference.
 </details>
 
-## 8. Repository layout
+## <img src="assets/sections/08.svg" alt="08" height="24"> Repository layout
 
 ```
 scripts/                     Analysis pipeline: rev1_* are the revision analyses, rev1_common.py the shared core,
@@ -248,10 +248,10 @@ results/                     Result CSVs (geometry-free); rev1_* belong to the r
 figures/                     Rendered figures, including the graphical abstract
 data/                        Indonesia and Washington data; the Italian rows are rebuilt locally
 revision/preregistration.md  Pre-registration of the revision analyses, with the deviations log
-assets/                      README banner and highlights panel (make_banner.py, make_highlights.py)
+assets/                      README banner, highlights panel and section numbers (make_*.py)
 ```
 
-## 9. Citation
+## <img src="assets/sections/09.svg" alt="09" height="24"> Citation
 
 The DOI, volume and page numbers will be added once the article is published. Until then:
 
@@ -265,19 +265,19 @@ The DOI, volume and page numbers will be added once the article is published. Un
 }
 ```
 
-## 10. Author
+## <img src="assets/sections/10.svg" alt="10" height="24"> Author
 
 **Nahla Nabil Skaik** · Arab Open University – Kingdom of Bahrain
 
-## 11. Acknowledgements
+## <img src="assets/sections/11.svg" alt="11" height="24"> Acknowledgements
 
 The study builds on openly shared data: the Italian slope-unit benchmark of Alvioli et al. (2024), the Pacitan
 landslide dataset of Samodra et al. (2024) and the USGS landslide inventory compilation of Belair, Mirus, Luna and
 Jones, with elevation from USGS 3DEP.
 
-## 12. License
+## <img src="assets/sections/12.svg" alt="12" height="24"> License
 
 MIT License (see `LICENSE`). It covers the analysis code in this repository (`scripts/`) and the derived results and
 figures produced by it. It does not cover the source datasets, which remain under their own terms: Italy (Alvioli et
 al., 2024; licence not stated by the source, not redistributed here), Indonesia (Samodra et al., 2024, Mendeley Data,
-CC BY 4.0) and Washington (Belair et al., USGS data release, CC0 1.0). See [Data](#5-data) above.
+CC BY 4.0) and Washington (Belair et al., USGS data release, CC0 1.0). See [Data](#data) above.
