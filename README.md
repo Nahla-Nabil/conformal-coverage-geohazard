@@ -1,14 +1,18 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Cross-Regional Coverage Behavior in Conformal Prediction for Landslide Susceptibility: Evidence from Two Domain Shifts. Geodata and AI, Elsevier, accepted 2026, open access. Italy is the source region; Indonesia and Washington are the targets." width="100%">
+  <img src="assets/banner.png" alt="Cross-Regional Coverage Behavior in Conformal Prediction for Landslide Susceptibility: Evidence from Two Domain Shifts. Geodata and AI, Elsevier, published 2026, open access. Italy is the source region; Indonesia and Washington are the targets." width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Journal-Geodata%20and%20AI-2a78d6" alt="Journal: Geodata and AI">
-  <img src="https://img.shields.io/badge/Elsevier-accepted%2023%20Dec%202026-eb6834" alt="Elsevier: accepted 23 Dec 2026">
-  <img src="https://img.shields.io/badge/Open%20access-CC%20BY%204.0-1a9e72" alt="Open access: CC BY 4.0">
+  <a href="https://www.sciencedirect.com/science/article/pii/S3050483X26001000"><img src="https://img.shields.io/badge/Read%20the%20article-ScienceDirect-0e1a2b?style=for-the-badge" alt="Read the article on ScienceDirect"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Journal-Geodata%20and%20AI-0e1a2b" alt="Journal: Geodata and AI">
+  <img src="https://img.shields.io/badge/Elsevier-published%2025%20Dec%202026-0e1a2b" alt="Elsevier: published online 25 Dec 2026">
+  <img src="https://img.shields.io/badge/Open%20access-CC%20BY%204.0-0e1a2b" alt="Open access: CC BY 4.0">
   <img src="https://img.shields.io/badge/Code-MIT-0e1a2b" alt="Code license: MIT">
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white" alt="Python 3.12">
-  <img src="https://img.shields.io/badge/Reproducible-baseline%20gate%20to%201e--9-8b4513" alt="Reproducible: baseline gate to 1e-9">
+  <img src="https://img.shields.io/badge/Python-3.12-0e1a2b?logo=python&logoColor=white" alt="Python 3.12">
+  <img src="https://img.shields.io/badge/Reproducible-baseline%20gate%20to%201e--9-0e1a2b" alt="Reproducible: baseline gate to 1e-9">
 </p>
 
 <p align="center">
@@ -29,9 +33,9 @@
 > a few points. Yet on gentle slopes in Indonesia it covers only 4 of 40 landslides, a failure that only stratified
 > evaluation reveals.
 
-This repository holds the analysis code, result files and figures for the paper, accepted for publication in
-*Geodata and AI* (Elsevier) on 23 December 2026. The article will be **open access** under CC BY 4.0; its DOI and
-citation will be added here once it is published.
+This repository holds the analysis code, result files and figures for the paper, published **open access** (CC BY 4.0)
+in *Geodata and AI* (Elsevier) and available online since 25 December 2026 as a journal pre-proof:
+**[read it on ScienceDirect](https://www.sciencedirect.com/science/article/pii/S3050483X26001000)**. Its DOI will be added here once it is registered.
 
 <p align="center">
   <img src="figures/graphical_abstract_elsevier.png" alt="Graphical abstract: pooled coverage looks fine, gentle-slope landslides are missed, the model under-predicts them, an excess of single-label sets flags the stratum and 20-100 target labels repair it" width="100%">
@@ -190,12 +194,12 @@ flowchart LR
     P["revision/preregistration.md<br/>reading rules fixed in advance"] -.-> A
     A --> R["results/rev1_*.csv"]
     R --> F["scripts/render_*.py<br/>figures/*.png"]
-    classDef data fill:#2a78d6,stroke:#1d5aa3,color:#fff
+    classDef data fill:#1f3550,stroke:#5d7fa6,color:#fff
     classDef core fill:#0e1a2b,stroke:#5d7fa6,color:#fff
-    classDef gate fill:#8b4513,stroke:#5e2e0c,color:#fff
-    classDef stop fill:#898781,stroke:#5f5d57,color:#fff
-    classDef out fill:#1a9e72,stroke:#12704f,color:#fff
-    classDef pre fill:#eb6834,stroke:#b84d22,color:#fff
+    classDef gate fill:#5d7fa6,stroke:#0e1a2b,color:#fff
+    classDef stop fill:#4a5361,stroke:#2e3540,color:#fff
+    classDef out fill:#1f3550,stroke:#5d7fa6,color:#fff
+    classDef pre fill:#1f3550,stroke:#5d7fa6,color:#fff,stroke-dasharray:4 3
     class D data
     class C,A core
     class G gate
@@ -253,7 +257,7 @@ assets/                      README banner, highlights panel and section numbers
 
 ## <img src="assets/sections/09.svg" alt="09" height="24"> Citation
 
-The DOI, volume and page numbers will be added once the article is published. Until then:
+Please cite the article as below. The DOI, volume and article number will be added once they are assigned.
 
 ```bibtex
 @article{skaik_conformal_coverage_landslides,
@@ -261,7 +265,9 @@ The DOI, volume and page numbers will be added once the article is published. Un
   title   = {Cross-Regional Coverage Behavior in Conformal Prediction for Landslide Susceptibility:
              Evidence from Two Domain Shifts},
   journal = {Geodata and AI},
-  note    = {Accepted for publication, 23 December 2026},
+  year    = {2026},
+  note    = {Journal pre-proof, available online 25 December 2026},
+  url     = {https://www.sciencedirect.com/science/article/pii/S3050483X26001000},
 }
 ```
 

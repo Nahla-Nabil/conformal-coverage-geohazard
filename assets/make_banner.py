@@ -44,7 +44,7 @@ def width(t):
 
 
 X0, XMAX = 80, W - 80
-ax.text(X0, 335, 'GEODATA AND AI  ·  ELSEVIER  ·  ACCEPTED 2026  ·  OPEN ACCESS', color=SUB,
+ax.text(X0, 335, 'GEODATA AND AI  ·  ELSEVIER  ·  PUBLISHED 2026  ·  OPEN ACCESS', color=SUB,
         fontsize=7.5, fontweight='bold', va='center')
 size = 19
 while True:  # largest title size whose longest line fits the banner
