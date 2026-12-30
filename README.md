@@ -8,6 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Journal-Geodata%20and%20AI-0e1a2b" alt="Journal: Geodata and AI">
+  <a href="https://doi.org/10.1016/j.geoai.2026.100150"><img src="https://img.shields.io/badge/DOI-10.1016%2Fj.geoai.2026.100150-0e1a2b" alt="DOI: 10.1016/j.geoai.2026.100150"></a>
   <img src="https://img.shields.io/badge/Elsevier-published%2025%20Dec%202026-0e1a2b" alt="Elsevier: published online 25 Dec 2026">
   <img src="https://img.shields.io/badge/Open%20access-CC%20BY%204.0-0e1a2b" alt="Open access: CC BY 4.0">
   <img src="https://img.shields.io/badge/Code-MIT-0e1a2b" alt="Code license: MIT">
@@ -34,8 +35,8 @@
 > evaluation reveals.
 
 This repository holds the analysis code, result files and figures for the paper, published **open access** (CC BY 4.0)
-in *Geodata and AI* (Elsevier) and available online since 25 December 2026 as a journal pre-proof:
-**[read it on ScienceDirect](https://www.sciencedirect.com/science/article/pii/S3050483X26001000)**. Its DOI will be added here once it is registered.
+in *Geodata and AI* (Elsevier) and available online since 25 December 2026 (in press; the online version includes the author's proof corrections):
+**[read it on ScienceDirect](https://www.sciencedirect.com/science/article/pii/S3050483X26001000)**, DOI [10.1016/j.geoai.2026.100150](https://doi.org/10.1016/j.geoai.2026.100150).
 
 <p align="center">
   <img src="figures/graphical_abstract_elsevier.png" alt="Graphical abstract: pooled coverage looks fine, gentle-slope landslides are missed, the model under-predicts them, an excess of single-label sets flags the stratum and 20-100 target labels repair it" width="100%">
@@ -257,7 +258,7 @@ assets/                      README banner, highlights panel and section numbers
 
 ## <img src="assets/sections/09.svg" alt="09" height="24"> Citation
 
-Please cite the article as below. The DOI, volume and article number will be added once they are assigned.
+Please cite the article as below. The volume and article number will be added once they are assigned.
 
 ```bibtex
 @article{skaik_conformal_coverage_landslides,
@@ -266,7 +267,8 @@ Please cite the article as below. The DOI, volume and article number will be add
              Evidence from Two Domain Shifts},
   journal = {Geodata and AI},
   year    = {2026},
-  note    = {Journal pre-proof, available online 25 December 2026},
+  doi     = {10.1016/j.geoai.2026.100150},
+  note    = {In press, available online 25 December 2026},
   url     = {https://www.sciencedirect.com/science/article/pii/S3050483X26001000},
 }
 ```
